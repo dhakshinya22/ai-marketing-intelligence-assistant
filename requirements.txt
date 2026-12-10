@@ -6,4 +6,6 @@
     beautifulsoup4
     pytest
     python-dotenv
+    groq
+    httpx
 </CodeBlock>
