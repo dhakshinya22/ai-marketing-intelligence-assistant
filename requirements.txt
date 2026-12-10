@@ -1,0 +1,9 @@
+<CodeBlock language="text" editable>
+    fastapi
+    uvicorn
+    streamlit
+    requests
+    beautifulsoup4
+    pytest
+    python-dotenv
+</CodeBlock>
